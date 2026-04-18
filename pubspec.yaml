@@ -1,0 +1,110 @@
+name: communion_scheduler
+description: 'Communion serving scheduler for first Sunday of the month.'
+publish_to: 'none'
+
+version: 1.0.2+3
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State
+  signals: ^6.0.0
+
+  # Database
+  drift: ^2.22.0
+  drift_flutter: ^0.2.4
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  # Utilities
+  intl: ^0.20.2
+
+  # Routing
+  auto_route: ^9.3.0
+
+  # Models
+  freezed_annotation: ^3.0.0
+  json_annotation: ^4.9.0
+
+  # UI
+  auto_size_text: ^3.0.0
+  google_fonts: ^6.2.1
+
+  # Logging
+  lumberdash: ^3.0.0
+  colorize_lumberdash: ^3.0.0
+
+  # Local packages
+  utilities:
+    path: ../utilities
+  supa_manager:
+    path: ../supa_manager
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code generation
+  drift_dev: ^2.22.0
+  build_runner: ^2.4.15
+  auto_route_generator: ^9.3.0
+  freezed: ^3.0.6
+  json_serializable: ^6.9.5
+
+  # Assets
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.5
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/fonts/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+
+# ─── flutter_launcher_icons ───────────────────────────────────────────────────
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: 'assets/app_icon_1024.png'
+  remove_alpha_ios: true
+  min_sdk_android: 21
+  web:
+    generate: false
+  windows:
+    generate: false
+  macos:
+    generate: false
+
+# ─── flutter_native_splash ────────────────────────────────────────────────────
+flutter_native_splash:
+  color: '#1A0A2E'
+  image: assets/app_icon_1024.png
+  android: true
+  ios: true
+  android_gravity: center
+  ios_content_mode: scaleAspectFit
+  android_12:
+    image: assets/app_icon_1024.png
+    color: '#1A0A2E'
+    icon_background_color: '#1A0A2E'
+  fullscreen: true
